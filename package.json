@@ -10,7 +10,9 @@
     "server:production": "npm run server -- --environment production",
     "update:themes": "git submodule update --remote --merge && git add ./themes/ && git commit -m ':arrow_up: Chore(deps): update theme and components version'",
     "new": "hugo new content",
-    "prepare": "git submodule update --init --recursive"
+    "prepare": "git submodule update --init --recursive",
+    "start": "npm run server",
+    "clean": "rm -rf public resources node_modules .hugo_build.lock"
   },
   "repository": {
     "type": "git",
